@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Ajay 👋
 
-<!--
-**BeenamoniAjay/BeenamoniAjay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 IT Administrator  
+☁️ Aspiring Cloud & DevOps Engineer  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Skills
+- Python  
+- Microsoft Azure  
+- Networking (DNS, DHCP, TCP/IP)  
+- Windows System Administration  
+- Git & GitHub  
+
+---
+
+## 📂 Projects
+- 🔹 TravelSafe Web Application (Azure Deployed)  
+- 🔹 Flask Notes Application  
+
+---
+
+## 🎯 Goal
+To become a Cloud / DevOps Engineer and build scalable applications.
+
+---
+
+## 🌐 Connect with Me
+- LinkedIn: https://www.linkedin.com/in/beenamoni-ajay-a3a843280
